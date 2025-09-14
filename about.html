@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Golden Strokesss</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <style>
+        /* Same styles as other pages for consistency */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            color: #333333;
+        }
+        .heading-font {
+            font-family: 'Raleway', sans-serif;
+        }
+        .gold-text {
+            color: #c0952d;
+        }
+        .bg-gold {
+            background-color: #c0952d;
+        }
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #c0952d;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .fade-in-section {
+            opacity: 0;
+        }
+        .fade-in-section.is-visible {
+            animation: fadeIn 1s ease forwards;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-sm shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl tracking-wider gold-text heading-font flex items-center">
+                    <i data-lucide="palette" class="mr-2 w-7 h-7"></i>
+                    Golden Strokesss
+                </a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-sm uppercase tracking-widest text-gray-600 hover:gold-text">Home</a>
+                    <a href="shop.html" class="nav-link text-sm uppercase tracking-widest text-gray-600 hover:gold-text">Shop</a>
+                    <a href="about.html" class="nav-link text-sm uppercase tracking-widest gold-text active">About</a>
+                </nav>
+                <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                    <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white">
+            <nav class="flex flex-col items-center px-6 pt-2 pb-4 space-y-4">
+                <a href="index.html" class="block w-full text-center py-2 text-sm uppercase tracking-widest text-gray-600 hover:gold-text">Home</a>
+                <a href="shop.html" class="block w-full text-center py-2 text-sm uppercase tracking-widest text-gray-600 hover:gold-text">Shop</a>
+                <a href="about.html" class="block w-full text-center py-2 text-sm uppercase tracking-widest gold-text">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="pt-32 pb-20 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url('https://placehold.co/1920x800/f0e9e0/f0e9e0?text=+');">
+            <div class="container mx-auto px-6">
+                <h1 class="text-5xl md:text-6xl heading-font text-gray-800">The Story of Golden Strokesss</h1>
+                <p class="text-lg text-gray-600 mt-4 max-w-3xl mx-auto">From a passionate hobby to a celebrated art form, this is our journey of preserving tradition and creating timeless beauty.</p>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="py-20 bg-white fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="https://placehold.co/800x900/d8c8b8/333?text=The+Artisan" alt="Founder of Golden Strokesss" class="rounded-lg shadow-2xl w-full">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h2 class="text-4xl heading-font text-gray-800 mb-6">Our Humble Beginnings</h2>
+                        <p class="text-gray-600 mb-4 leading-relaxed">Golden Strokesss was born from a deep love for both art and heritage. Our founder, a passionate artist, discovered the ancient craft of gold plating and was mesmerized by its ability to transform paintings into radiant masterpieces. What started as a personal quest to beautify her own home soon blossomed into a business dedicated to sharing this unique art form with the world.</p>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Each piece we create is a testament to patience, precision, and a passion for preserving timeless techniques. We believe that art should not only be seen but felt, and the addition of real gold leaf brings a warmth and luxury that is simply unparalleled.</p>
+                        <p class="text-gray-700 font-semibold heading-font text-xl">- Founder, Golden Strokesss</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Philosophy Section -->
+        <section class="py-20 bg-gray-50 fade-in-section">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl heading-font text-gray-800 mb-4">Our Philosophy</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-12">We are guided by three core principles that define every piece we create.</p>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="p-8">
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-gold text-white rounded-full p-5">
+                                <i data-lucide="gem" class="w-10 h-10"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl heading-font text-gray-800 mb-3">Unmatched Quality</h3>
+                        <p class="text-gray-600">We use only the finest 24k gold leaf and premium materials to ensure your artwork not only shines today, but for generations to come.</p>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-center mb-4">
+                             <div class="bg-gold text-white rounded-full p-5">
+                                <i data-lucide="hand" class="w-10 h-10"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl heading-font text-gray-800 mb-3">Artisanal Craftsmanship</h3>
+                        <p class="text-gray-600">Every stroke, every leaf of gold is applied by hand with meticulous care and attention to detail, honouring age-old traditions.</p>
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-center mb-4">
+                             <div class="bg-gold text-white rounded-full p-5">
+                                <i data-lucide="sparkles" class="w-10 h-10"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl heading-font text-gray-800 mb-3">Timeless Elegance</h3>
+                        <p class="text-gray-600">Our goal is to create more than just decor; we create heirlooms—pieces of timeless elegance that elevate any space.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- A Glimpse into the Studio -->
+        <section class="py-20 bg-white fade-in-section">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl heading-font text-gray-800 text-center mb-12">A Glimpse Into The Studio</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-w-1 aspect-h-1">
+                        <img src="https://placehold.co/600x600/e0dacc/333?text=Tools" alt="Gilding tools" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-w-1 aspect-h-1">
+                        <img src="https://placehold.co/600x600/d8c8b8/333?text=Details" alt="Applying gold leaf" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-w-1 aspect-h-1">
+                        <img src="https://placehold.co/600x600/d0c0a8/333?text=Process" alt="Work in progress" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                     <div class="overflow-hidden rounded-lg shadow-lg aspect-w-1 aspect-h-1">
+                        <img src="https://placehold.co/600x600/c8b898/333?text=Finished+Art" alt="Finished artwork" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- CTA Section -->
+        <section class="py-20 bg-gray-50 text-center fade-in-section">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl heading-font text-gray-800 mb-4">Bring Timeless Luxury to Your Walls</h2>
+                <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">Explore our collection of handcrafted gilded art and find the perfect piece to transform your space.</p>
+                <a href="shop.html" class="inline-block bg-gold text-white font-bold uppercase tracking-widest py-4 px-10 rounded-md hover:bg-opacity-90 transition-all duration-300 shadow-xl">Shop The Collection</a>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer Section -->
+    <footer class="bg-gray-100 py-10">
+        <!-- Footer content is the same -->
+        <div class="container mx-auto px-6 text-center text-gray-600">
+             <a href="index.html" class="text-3xl tracking-wider gold-text heading-font flex items-center justify-center mb-4">
+                    <i data-lucide="palette" class="mr-2 w-8 h-8"></i>
+                    Golden Strokesss
+                </a>
+            <div class="flex justify-center space-x-6 mb-6">
+                 <a href="#" class="text-gray-500 hover:gold-text transition-colors">
+                     <i data-lucide="instagram"></i>
+                 </a>
+                 <a href="#" class="text-gray-500 hover:gold-text transition-colors">
+                     <i data-lucide="facebook"></i>
+                 </a>
+                 <a href="#" class="text-gray-500 hover:gold-text transition-colors">
+                     <i data-lucide="twitter"></i>
+                 </a>
+            </div>
+            <p class="text-sm">&copy; 2024 Golden Strokesss. All Rights Reserved. Crafted with love.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            // Intersection Observer for fade-in animations
+            const sections = document.querySelectorAll('.fade-in-section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+
+</html>
+

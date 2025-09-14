@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Strokesss - The Art of Gold Plating</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f9f9f9;
+            color: #333333;
+        }
+        .heading-font {
+            font-family: 'Raleway', sans-serif;
+        }
+        .gold-text {
+            color: #c0952d;
+        }
+        .bg-gold {
+            background-color: #c0952d;
+        }
+        .border-gold {
+            border-color: #c0952d;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), url('https://placehold.co/1920x1080/fdf8f0/fdf8f0');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #c0952d;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Text Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fadeInUp {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="index.html" class="text-2xl tracking-wider gold-text heading-font flex items-center">
+                    <i data-lucide="palette" class="mr-2 w-7 h-7"></i>
+                    Golden Strokesss
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-sm uppercase tracking-widest gold-text active">Home</a>
+                    <a href="shop.html" class="nav-link text-sm uppercase tracking-widest text-gray-600 hover:gold-text">Shop</a>
+                    <a href="about.html" class="nav-link text-sm uppercase tracking-widest text-gray-600 hover:gold-text">About</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                    <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white">
+            <nav class="flex flex-col items-center px-6 pt-2 pb-4 space-y-4">
+                <a href="index.html" class="block w-full text-center py-2 text-sm uppercase tracking-widest gold-text">Home</a>
+                <a href="shop.html" class="block w-full text-center py-2 text-sm uppercase tracking-widest text-gray-600 hover:gold-text">Shop</a>
+                <a href="about.html" class="block w-full text-center py-2 text-sm uppercase tracking-widest text-gray-600 hover:gold-text">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="h-screen flex items-center justify-center hero-bg">
+            <div class="text-center px-6">
+                <h1 class="text-5xl md:text-6xl heading-font text-gray-800 leading-tight mb-4 animate-fadeInUp" style="animation-delay: 0.2s;">Transforming Art with <span class="gold-text">Golden Strokes</span></h1>
+                <p class="text-base md:text-lg text-gray-600 max-w-3xl mx-auto mb-8 animate-fadeInUp" style="animation-delay: 0.6s;">Experience the ancient craft of gold plating, bringing a timeless radiance and unparalleled luxury to modern masterpieces.</p>
+                <a href="#gallery" class="bg-gold text-white font-bold uppercase tracking-widest py-3 px-8 rounded-md hover:bg-opacity-90 transition-all duration-300 shadow-lg animate-fadeInUp" style="animation-delay: 1s;">Explore The Collection</a>
+            </div>
+        </section>
+
+        <!-- Featured Gallery Section -->
+        <section id="gallery" class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-sm uppercase tracking-widest gold-text mb-2">Collection</h2>
+                    <h3 class="text-4xl md:text-5xl heading-font text-gray-800">Featured Masterpieces</h3>
+                </div>
+                
+                <div class="space-y-20">
+                    <!-- Featured Item 1 -->
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <img src="img1.png" alt="Gold Plated Painting 1" class="w-full h-auto rounded-lg shadow-xl">
+                        </div>
+                        <div class="text-center md:text-left">
+                            <h4 class="text-4xl heading-font text-gray-800 mb-4">Golden Serenade</h4>
+                            <p class="text-gray-600 mb-6 leading-relaxed">Two gilded hummingbirds grace a delicate rose, brought to life with 24K gold accents. This piece captures nature's timeless artistry as fine details shimmer in a dynamic interplay of light and shadow.</p>
+                            <a href="shop.html" class="text-gold font-bold uppercase tracking-widest hover:underline">View in Shop &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Featured Item 2 -->
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div class="md:order-2">
+                             <img src="img2.png" alt="Gold Plated Painting 2" class="w-full h-auto rounded-lg shadow-xl">
+                        </div>
+                        <div class="md:order-1 text-center md:text-left">
+                            <h4 class="text-4xl heading-font text-gray-800 mb-4">The Gilded Swan</h4>
+                            <p class="text-gray-600 mb-6 leading-relaxed">A majestic swan glides across tranquil waters, illuminated by a gilded moon. Brought to life with 24K gold accents, the piece captures a serene moment of natural elegance, with a beautiful interplay of light and texture.</p>
+                            <a href="shop.html" class="text-gold font-bold uppercase tracking-widest hover:underline">View in Shop &rarr;</a>
+                        </div>
+                    </div>
+                    <!-- Featured Item 3 -->
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <img src="img3.png" alt="Gold Plated Painting 3" class="w-full h-auto rounded-lg shadow-xl">
+                        </div>
+                         <div class="text-center md:text-left">
+                            <h4 class="text-4xl heading-font text-gray-800 mb-4">Radiant Enlightenment</h4>
+                            <p class="text-gray-600 mb-6 leading-relaxed">This artwork captures the moment of awakening, with the central figure and tree gilded in 24K gold. The textured, radiant backdrop contrasts beautifully with the gleaming gold, symbolizing a powerful yet serene spiritual energy.</p>
+                            <a href="shop.html" class="text-gold font-bold uppercase tracking-widest hover:underline">View in Shop &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section id="process" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="text-center">
+                    <h2 class="text-sm uppercase tracking-widest gold-text mb-2">Our Craft</h2>
+                    <h3 class="text-4xl md:text-5xl heading-font text-gray-800 mb-12">The Gilding Process</h3>
+                </div>
+                <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-24 h-24 mb-6 rounded-full border-2 border-gold flex items-center justify-center bg-gold/10">
+                           <i data-lucide="paintbrush" class="w-10 h-10 gold-text"></i>
+                        </div>
+                        <h4 class="text-2xl heading-font text-gray-800 mb-3">1. Consultation</h4>
+                        <p class="text-gray-600 leading-relaxed">We begin by understanding your vision and the essence of the artwork to be gilded.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-24 h-24 mb-6 rounded-full border-2 border-gold flex items-center justify-center bg-gold/10">
+                            <i data-lucide="gem" class="w-10 h-10 gold-text"></i>
+                        </div>
+                        <h4 class="text-2xl heading-font text-gray-800 mb-3">2. Preparation</h4>
+                        <p class="text-gray-600 leading-relaxed">The painting is carefully prepared, ensuring the surface is perfect for applying the gold leaf.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-24 h-24 mb-6 rounded-full border-2 border-gold flex items-center justify-center bg-gold/10">
+                             <i data-lucide="sparkles" class="w-10 h-10 gold-text"></i>
+                        </div>
+                        <h4 class="text-2xl heading-font text-gray-800 mb-3">3. Gilding</h4>
+                        <p class="text-gray-600 leading-relaxed">With a steady hand, genuine gold leaf is applied, transforming the piece into a luminous work of art.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-100 py-10">
+        <div class="container mx-auto px-6 text-center text-gray-600">
+             <a href="index.html" class="text-3xl tracking-wider gold-text heading-font flex items-center justify-center mb-4">
+                    <i data-lucide="palette" class="mr-2 w-8 h-8"></i>
+                    Golden Strokesss
+                </a>
+            <div class="flex justify-center space-x-6 mb-6">
+                 <a href="#" class="text-gray-500 hover:gold-text transition-colors">
+                     <i data-lucide="instagram"></i>
+                 </a>
+                 <a href="#" class="text-gray-500 hover:gold-text transition-colors">
+                     <i data-lucide="facebook"></i>
+                 </a>
+                 <a href="#" class="text-gray-500 hover:gold-text transition-colors">
+                     <i data-lucide="twitter"></i>
+                 </a>
+            </div>
+            <p class="text-sm">&copy; 2024 Golden Strokesss. All Rights Reserved. Crafted with love.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const header = document.getElementById('header');
+        
+        // Toggle mobile menu
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Change header background on scroll
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white', 'shadow-lg');
+                header.classList.remove('bg-white/80');
+            } else {
+                header.classList.remove('bg-white', 'shadow-lg');
+                header.classList.add('bg-white/80');
+            }
+        });
+    </script>
+
+</body>
+</html>
+
+
